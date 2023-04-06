@@ -178,7 +178,7 @@ string                    | location   | name of the component/slot.
 string                    | type       | *deviceType* for device's slot.
 string                    | elemOrient | **Mandatory for rack slot.** "horizontal" or "vertical".
 float[3]                  | elemPos    | [x,y,z]
-flaot[3]                  | elemSize   | [width,depth,height]
+float[3]                  | elemSize   | [width,depth,height]
 string                    | labelPos   | "front", "rear", "frontrear", "top", "right", "left" or "none"
 string                    | color      | Hexadecimal code or `@[definedColor]`.
 Dictionary<string,string> | attributes | Custom attributes for the component / Attributes for slot.
