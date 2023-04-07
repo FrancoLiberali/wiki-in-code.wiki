@@ -59,7 +59,7 @@
 ```  
 ## Use a variable:  
 ```
-${[name]} or $[name] (in that case the parser uses the longest identifier as [name])
+${[name]} or $[name] (in that case the longest identifier is used as [name])
 ```  
 
 # Comments
