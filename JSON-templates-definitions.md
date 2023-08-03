@@ -1,13 +1,13 @@
 # Contents
-- [Building template](#Building-template)
-- [Room template](#Room-template)
-  - [Separators definition](#Separators-definition)
-  - [Pillars definition](#Pillars-definition)
-  - [Tiles definition](#Tiles-definition)
-  - [Rows definition](#Rows-definition)
-- [Object template](#Object-template)
-  - [Components/slots definition](#Componentsslots-definition)
-- [Colors definition](#Colors-definition)
+- [Building template](#building-template)
+- [Room template](#room-template)
+  - [Separators definition](#separators-definition)
+  - [Pillars definition](#pillars-definition)
+  - [Tiles definition](#tiles-definition)
+  - [Rows definition](#rows-definition)
+- [Object template](#object-template)
+  - [Components/slots definition](#componentsslots-definition)
+- [Colors definition](#colors-definition)
 
 # Building template
 **This template is still in progress.**
