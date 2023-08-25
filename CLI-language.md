@@ -162,15 +162,22 @@ Its name will be displayed in the center of the room in its local coordinates sy
 
 ## Create a Rack
 Rack must be child of a room.  
-*`[pos]` is a Vector2 [x,y] (tile,tile) or a Vector3 [x,y,z] (tile,tile,cm) if the rack is wall mounted. It can be decimal or fraction. Can also be negative  
+`[pos]` is a Vector2 [x,y] (tile,tile) or a Vector3 [x,y,z] (tile,tile,cm) if the rack is wall mounted. It can be decimal or fraction. Can also be negative  
+`[unit]` is "t" (tiles), "m" (meters) or "f" (feet)  
+`[rotation]` is a Vector3 of angles or one of following keywords :  
+  "front":  [0, 0, 180]  
+  "rear":   [0, 0, 0]  
+  "left":   [0, 90, 0]  
+  "right":  [0, -90, 0]  
+  "top":    [90, 0, 0]  
+  "bottom": [-90, 0, 0]  
 `[size]` is a Vector3 [width,length,height] (cm,cm,u)  
 `[template]` is the name of the rack template  
-`[orientation]` is front|rear|left|right*  
 ```
-+rack:[name]@[pos]@[size]@[orientation]  
-+rack:[name]@[pos]@[template]@[orientation]  
-+rk:[name]@[pos]@[size]@[orientation]  
-+rk:[name]@[pos]@[template]@[orientation]
++rack:[name]@[pos]@[unit]@[rotation]@[size]
++rack:[name]@[pos]@[unit]@[rotation]@[template
++rk:[name]@[pos]@[unit]@[rotation]@[size]
++rk:[name]@[pos]@[unit]@[rotation]@[template]
 ```  
 
 ## Create a Device
