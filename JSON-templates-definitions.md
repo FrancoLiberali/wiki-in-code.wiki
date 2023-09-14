@@ -38,8 +38,8 @@ float[2]   | center          | The coordinates [x,y] in m of the center of the b
   "floorUnit"       : "",
   "technicalArea"   : [0,0,0,0],
   "reservedArea"    : [0,0,0,0],
-  "separators"      : [],
-  "pillars"         : [],
+  "separators"      : {},
+  "pillars"         : {},
   "colors"          : [],
   "tiles"           : [],
   "rows"            : [],
@@ -50,30 +50,32 @@ float[2]   | center          | The coordinates [x,y] in m of the center of the b
 ```  
 Type       | Attribute       | Comment
 -----------|-----------------|----------
-string     | slug            | Name used for using the template, without spaces or points.
-string     | category        | Defines which template it is. "room" is mandatory here.
-string     | axisOrientation | List of possible orientations [here](https://github.com/ditrit/OGREE-3D/wiki/How-it-works#Orientations).
-float[3]   | sizeWDHm        | Size of the room in meter : [width,depth,height].
-string     | floorUnit       | Unit used for placing objects in the room. List of possible units [here](https://github.com/ditrit/OGREE-3D/wiki/How-it-works#Floor-units).
-int[4]     | technicalArea   | Tiles used for the technical area : [front,back,right,left].
-int[4]     | reservedArea    | Tiles used for the reserved area : [front,back,right,left].
-struct[]   | separators      | Wire mesh or plain walls ([See below](#Separators-definition)).
-struct[]   | pillars         | Pillars in the room ([See below](#Pillars-definition)).
-struct[]   | colors          | Custom colors used only in the current json template. ([See below](#Colors-definition))
-struct[]   | tiles           | Tiles definition. ([See below](#Tiles-definition))
-struct[]   | rows            | Not implemented yet. ([See below](#Aisles-definition))
-float[2][] | vertices        | Coordinates of the corners of the room in cm.
-float      | tileAngle       | Rotation angle of all tiles.
-float[2]   | center          | The coordinates [x,y] in cm of the center of the building. Used to display the building's name.
+string                     | slug            | Name used for using the template, without spaces or points.
+string                     | category        | Defines which template it is. "room" is mandatory here.
+string                     | axisOrientation | List of possible orientations [here](https://github.com/ditrit/OGREE-3D/wiki/How-it-works#Orientations).
+float[3]                   | sizeWDHm        | Size of the room in meter : [width,depth,height].
+string                     | floorUnit       | Unit used for placing objects in the room. List of possible units [here](https://github.com/ditrit/OGREE-3D/wiki/How-it-works#Floor-units).
+int[4]                     | technicalArea   | Tiles used for the technical area : [front,back,right,left].
+int[4]                     | reservedArea    | Tiles used for the reserved area : [front,back,right,left].
+Dictionary<string, struct> | separators      | Wire mesh or plain walls ([See below](#Separators-definition)).
+Dictionary<string, struct> | pillars         | Pillars in the room ([See below](#Pillars-definition)).
+struct[]                   | colors          | Custom colors used only in the current json template. ([See below](#Colors-definition))
+struct[]                   | tiles           | Tiles definition. ([See below](#Tiles-definition))
+struct[]                   | rows            | Not implemented yet. ([See below](#Aisles-definition))
+float[2][]                 | vertices        | Coordinates of the corners of the room in cm.
+float                      | tileAngle       | Rotation angle of all tiles.
+float[2]                   | center          | The coordinates [x,y] in cm of the center of the building. Used to display the building's name.
 
 
 
 ## Separators definition
 ```json
 {
-  "startPosXYm" : [0,0],
-  "endPosXYm"   : [0,0],
-  "type"        : "wireframe|plain"
+  "sepname": {
+    "startPosXYm" : [0,0],
+    "endPosXYm"   : [0,0],
+    "type"        : "wireframe|plain"
+  }
 }
 ```
 Type     | Attribute   | Comment
@@ -85,9 +87,11 @@ string   | type        | "wireframe" or "plain": how is it displayed in the 3D C
 ## Pillars definition
 ```json
 {
-  "centerXY" : [0,0],
-  "sizeXY"   : [0,0],
-  "rotation" : 0
+  "pillarname": {
+    "centerXY" : [0,0],
+    "sizeXY"   : [0,0],
+    "rotation" : 0
+  }
 }
 ```
 Type     | Attribute   | Comment
