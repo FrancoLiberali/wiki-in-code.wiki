@@ -260,21 +260,23 @@ You can modify areas only if the room has no racks in it.
 
 ## Add a separator to a room
 Add a separator (wired or plain wall) inside a room.  
-*`[startPos]` is a vector2: [x,y] (m,m)  
+*`[name]` is an identifier for the separator  
+`[startPos]` is a vector2: [x,y] (m,m)  
 `[endPos]` is a vector2: [x,y] (m,m)  
 `[type]` is the type of wall: wireframe or plain*  
 ```
-[room]:separator=[startPos]@[endPos]@[type]
+[room]:separator=[name]@[startPos]@[endPos]@[type]
 ```
 It will add the given coordinates to `[room].attributes["separators"]` witch is a list of all its separators parameters
 
 ## Add a pillar to a room
 Add a pillar inside a room.  
-*`[centerXY]` is a vector2: [x,y] (m,m)  
+*`[name]` is an identifier for the pillar  
+`[centerXY]` is a vector2: [x,y] (m,m)  
 `[sizeXY]` is a vector2: [x,y] (m,m)  
 `[rotation]` is the angle of the pillar, in degree*  
 ```
-[room]:pillar=[centerXY]@[sizeXY]@[rotation]
+[room]:pillar=[name]@[centerXY]@[sizeXY]@[rotation]
 ```
 It will add the given coordinates to `[room].attributes["pillars"]` witch is a list of all its pillars parameters
 
