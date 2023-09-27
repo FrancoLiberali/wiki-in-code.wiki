@@ -21,15 +21,17 @@ On this page you will see how to set up your linux development environment, incl
     ```bash
     echo "alias cli='./cli --user admin --password admin'" >> ~/.bashrc
     ```
-6. Copy the file `OGrEE-CORE/config-example.toml` as `OGrEE-CORE/config.toml`
+6. Copy the file `OGrEE-Core/config-example.toml` as `OGrEE-Core/config.toml`
 7. Launch the CLI with `cli`
-8. Download the latest version of OGrEE-3D for linux from https://github.com/ditrit/OGrEE-3D/releases
+8. Download the latest version of OGrEE-3D from https://github.com/ditrit/OGrEE-3D/releases
 9. Unzip the downloaded file
 10. Enter the unzipped folder
 11. `chmod +x OGrEE-3D.x86_64`
 12. Launch the 3D with `./OGrEE-3D.x86_64`
 
-This way, you will be ready to run OGrEE-CLI and OGrEE-3D. Also, if you are part of the Ogree team, you will also have access to the demos in Nextcloud. To use them:
+This way, you will be ready to run OGrEE-CLI and OGrEE-3D.
+
+Also, if you are part of the OGrEE team, you will also have access to the demos in Nextcloud. To use them:
 
 1. Install nextcloud-desktop
 2. Connect to Ogree's nextcloud: https://nextcloud.ditrit.io/
