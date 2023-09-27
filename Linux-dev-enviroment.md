@@ -33,11 +33,11 @@ This way, you will be ready to run OGrEE-CLI and OGrEE-3D. Also, if you are part
 
 1. Install nextcloud-desktop
 2. Connect to Ogree's nextcloud: https://nextcloud.ditrit.io/
-3. Make a folder sync that includes at least `Ogree/0_modeles3D` and `Ogree/4_customers`.
+3. Make a folder sync that includes at least `Ogree/0_modeles3D` and `Ogree/4_customers`
 4. Create a `YOURNAME_root.ocli` file that will allow you to run the different demos:
 
-    a. Make a copy of one of the root files found in `Ogree/4_customers`.
+    a. Make a copy of one of the root files found in `Ogree/4_customers`
 
-    b. Modify the line starting with `.var:ROOT={path}`, replacing `{path}` with the location of the Ogree's nextcloud folder on your computer.
+    b. Modify the line starting with `.var:ROOT={path}`, replacing `{path}` with the location of the Ogree's nextcloud folder on your computer
 
-5. In the CLI, run `.cmds:{path}`, where `{path}` is the path to the root file created in the previous step. This command will run the demo creation, which you can interact with via the CLI. Run the `draw` command to view the demo in 3D.
+5. In the CLI, run `.cmds:{path}`, where `{path}` is the path to the root file created in the previous step. This command will run the demo creation, which you can interact with via the CLI. Run the `draw` command to view the demo in 3D
