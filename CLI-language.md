@@ -301,6 +301,11 @@ _:[attribute]=[value]
 [name]:description[N]=[value] where [N] is an index, starting at 1
 ```
 
+- Object's clearance are vector6, they define how much gap (in mm) has to be left on each side of the object :
+```
+[name]:clearance=[front, rear, left, right, top, bottom]
+```
+
 ## Labels
 Some objects have a label displayed in there 3D model: racks, devices, rack groups and corridors.  
 The default label is the object's name.  
