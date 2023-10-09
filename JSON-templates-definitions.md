@@ -145,7 +145,8 @@ string | orientation | -
   },
   "colors"      : [],
   "components"  : [],
-  "slots"       : []
+  "slots"       : [],
+  "clearance"   : [0, 0, 0, 0, 0, 0]
 }
 ```
 Type                       | Attribute   | Comment
@@ -160,6 +161,7 @@ string                     | type        | **Only used for devices.** Complete *
 struct[]                   | colors      | Custom colors used only in the current json template. ([See below](#Colors-definition))
 struct[]                   | components  | Sub-parts of the object, with OgreeObject properties. ([See below](#Componentsslots-definition))
 struct[]                   | slots       | Slots to place devices. ([See below](#Componentsslots-definition))
+float[6]                   | clearance   | [front, rear, left, right, top, bottom] in mm.
 
 ## Components/slots definition
 ```json
