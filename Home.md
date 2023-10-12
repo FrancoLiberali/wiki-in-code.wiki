@@ -22,9 +22,8 @@ OGrEE 3D was firstly designed
 - to avoid loosing time updating "vision/draw.io" schemas
 - to propose a funny-visual-3D representation of a datacenter with the ability to display any kind of information on 3D objects  
 
+# Demo
 Here is an example video of an OGrEE usage:  
-
-
 
 https://github.com/ditrit/OGrEE-Core/assets/35805113/d6fe1a3e-9c5f-42e7-b926-1c6211a7df0d
 
