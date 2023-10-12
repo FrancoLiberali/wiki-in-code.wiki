@@ -23,4 +23,9 @@ OGrEE 3D was firstly designed
 - to propose a funny-visual-3D representation of a datacenter with the ability to display any kind of information on 3D objects  
 
 Here is an example video of an OGrEE usage:  
-[![Watch the video](https://img.youtube.com/vi/OU3gOS__lcg/hqdefault.jpg)](https://youtu.be/OU3gOS__lcg)
+
+
+
+https://github.com/ditrit/OGrEE-Core/assets/35805113/d6fe1a3e-9c5f-42e7-b926-1c6211a7df0d
+
+[Youtube link](https://youtu.be/OU3gOS__lcg)
